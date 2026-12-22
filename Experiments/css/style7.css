@@ -52,3 +52,4 @@
 .clear {
     clear: both;
 }
+.nav-row-1 a:focus-visible, .nav-row-2 a:focus-visible { outline: 2px solid #1f2937; }
