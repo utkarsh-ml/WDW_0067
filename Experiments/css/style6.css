@@ -87,3 +87,6 @@ header {
 .buy-btn:hover {
     background-color: #1d4ed8;
 }
+/* Keep the product card within narrow screens. */
+.product-container { box-sizing: border-box; max-width: calc(100% - 24px); }
+.buy-btn:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 3px; }
