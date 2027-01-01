@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #34342f; background: #f7f5ef; font-family: Georgia, serif; line-height: 1.65; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 17px 7%; background: #fff; font-family: Arial, sans-serif; }
+.topbar a { color: #526448; text-decoration: none; }
+.topbar span { font-weight: bold; letter-spacing: 3px; }
+.recipe-layout { max-width: 1000px; margin: 38px auto; padding: 0 22px; }
+.recipe-intro { text-align: center; }
+.eyebrow { color: #77835e; font: bold .75rem Arial, sans-serif; letter-spacing: 2px; }
+h1 { margin: 8px 0; color: #394b35; font-size: clamp(2.3rem, 5vw, 3.7rem); }
+.recipe-intro > p:not(.eyebrow) { max-width: 650px; margin: 12px auto; }
+.details { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; margin: 22px 0; font: .9rem Arial, sans-serif; }
+.food-art { height: 230px; display: grid; place-items: center; border-radius: 14px; background: #e9e7d9; }
+.plate { width: 180px; height: 180px; display: grid; place-items: center; border: 12px solid white; border-radius: 50%; background: #d9c9a7; box-shadow: 0 5px 18px #7775; }
+.pasta { color: #a94e36; text-align: center; font-size: 1.5rem; line-height: 1.7; }
+.recipe-columns { display: grid; grid-template-columns: .85fr 1.15fr; gap: 22px; margin-top: 25px; }
+.panel { padding: 24px; border: 1px solid #e6e2d6; border-radius: 10px; background: white; }
+.panel h2 { margin-top: 0; color: #526448; }
+li { padding: 5px 0; }
+.ingredients li::marker { color: #849568; }
+.tip { margin: 22px 0; padding: 17px; border-left: 4px solid #9aa77d; background: #e9eddf; }
+footer { padding: 18px; text-align: center; color: white; background: #394b35; }
+@media (max-width: 700px) { .recipe-columns { grid-template-columns: 1fr; } .topbar { gap: 10px; font-size: .85rem; } .details { gap: 12px; } }
